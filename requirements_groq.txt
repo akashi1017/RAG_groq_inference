@@ -1,0 +1,14 @@
+pydantic==1.10.13
+
+langchain==0.1.20
+langchain-core==0.1.52
+langchain-community==0.0.38
+langchain-groq==0.0.6
+
+streamlit==1.30.0
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+
+faiss-cpu==1.7.4
+InstructorEmbedding==1.0.1
+sentence-transformers==2.2.2
